@@ -50,7 +50,7 @@ My main research interest lies at the intersection of [computational topology](h
 - **Combinatorial width parameters for 3-dimensional manifolds** <br> PhD thesis, IST
 Austria, Klosterneuburg, Austria, June 2020. <br> [[doi]](https://doi.org/10.15479/AT:ISTA:8032){:target="_blank"} [[IST-REx]](https://research-explorer.app.ist.ac.at/record/8032){:target="_blank"}
 - **The Alexander polynomial** (in Hungarian) <br> BSc thesis, Eötvös Loránd
-University, Budapest, Hungary, May 2013. <br> [[URL]](https://web.cs.elte.hu/blobs/diplomamunkak/bsc_mat/2013/huszar_kristof.pdf){:target="_blank"} ([archived link](https://web.archive.org/web/20240626211645/https://web.cs.elte.hu/blobs/diplomamunkak/bsc_mat/2013/huszar_kristof.pdf){:target="_blank"})
+University, Budapest, Hungary, May 2013. <br> [[URL]](https://web.cs.elte.hu/blobs/diplomamunkak/bsc_mat/2013/huszar_kristof.pdf){:target="_blank"} [[archived link]](https://web.archive.org/web/20240626211645/https://web.cs.elte.hu/blobs/diplomamunkak/bsc_mat/2013/huszar_kristof.pdf){:target="_blank"}
 
 ___
 
