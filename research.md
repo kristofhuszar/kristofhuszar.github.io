@@ -26,6 +26,7 @@ My main research interest lies at the intersection of [computational topology](h
 
 ### Preprints
 
+- **Bounded twin-width refinement of triangulations** <br> with [Édouard Bonnet](https://perso.ens-lyon.fr/edouard.bonnet/){:target="_blank"} <br> [[arXiv]](https://arxiv.org/abs/2611.37666){:target="_blank"} [[Lax]](https://laxarchive.org/lax-919488){:target="_blank"}
 - **Topologically stable Hough transform** <br> with [Stefan Huber](https://www.sthu.org/){:target="_blank"}, [Michael Kerber](https://www.geometrie.tugraz.at/kerber/){:target="_blank"}, and [Martin Uray](https://martinuray.github.io/){:target="_blank"} <br> [[arXiv]](https://arxiv.org/abs/2603.08245){:target="_blank"} [[EuroCG 2026]](https://eurocg26.fernuni-hagen.de/accepted-contributions.html){:target="_blank"}
 
 
